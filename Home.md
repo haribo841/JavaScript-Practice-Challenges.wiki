@@ -1,4 +1,4 @@
-n the world of programming, coding challenges are an excellent way to develop skills and test knowledge. For those looking to tackle JavaScript challenges, Edabit offers a rich library of tasks that can aid in learning and refining programming techniques.
+In the world of programming, coding challenges are an excellent way to develop skills and test knowledge. For those looking to tackle JavaScript challenges, Edabit offers a rich library of tasks that can aid in learning and refining programming techniques.
 
 GitHub, home to millions of programming projects, is also a platform where developers can share their solutions and collaborate on various challenges. For example, repositories like "JavaScript Mastery: Projects and Challenges" showcase how users share their answers to questions and solutions to programming exercises, fostering a community of learning and collaboration.
 
