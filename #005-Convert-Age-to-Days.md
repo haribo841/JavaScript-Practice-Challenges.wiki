@@ -1,21 +1,24 @@
-# [Return the Next Number from the Integer Passed](https://edabit.com/challenge/wAdE9te55cowBLcPs)
-Published by [Matt](https://edabit.com/user/BkPgkDQGHm66X4Qai)
+# [Convert Age to Days](https://edabit.com/challenge/nkkKguC5TgWnBiMLA)
+Published by [medyah99](https://edabit.com/user/medyah99)
 
-algebra math numbers
+algebra algorithms math
 
-Create a function that takes `voltage` and `current` and returns the calculated **power**.
+Create a function that takes the age in years and returns the age in days.
 
-`circuitPower(230, 10) ➞ 2300`
+`CalcAge(65) ➞ 23725`
 
-`circuitPower(110, 3) ➞ 330`
+`CalcAge(0) ➞ 0`
 
-`circuitPower(480, 20) ➞ 9600`
+`CalcAge(20) ➞ 7300`
 
-* Requires basic calculation of electrical circuits.
+Notes
+* Use 365 days as the length of a year for this challenge.
+* Ignore leap years and days between last birthday and now.
+* Expect only positive integer inputs.
 
 ### Complexity
-_O(1)_, function performs a simple arithmetic operation—multiplying voltage and current—which executes in constant time and uses constant space.
+_O(1)_, function performs a simple multiplication operation—multiplying the input age (in years) by 365—which takes constant time and uses constant space..
 
 This means that the execution time and memory usage remain the same regardless of the input size.
 
-![flowchart](https://lh3.googleusercontent.com/pw/AP1GczOtFXmDvzxc9CspajUWxfYY71hOt-1qgY3KWttJZMV4DLOGD2XKzTEsEB4Vgy3ft3E32PXVGuwa1VpNPX0Sn_fYho--KTLzBEeRgjHkR95CKn9-L_8kJd29KF-ZTxAAdWSIzpwmJ7hy3XbpihTG7X4T=w1560-h782-s-no-gm?authuser=4)
+![flowchart](https://lh3.googleusercontent.com/pw/AP1GczMbyAddKy54VjgcDppXbYffz2lAxeQ6R7TL9hwJfdMPmE-kmAZJqpNwyxMNtQAF0yr9sf33I8bgQsqKK7vIdQT2WAm0xbYSXVVqWSI3dC05hX39tJdtmEVQlsIYzprQakGjstKZIpduOofvf2qfDlq9=w1560-h782-s-no-gm?authuser=4)
