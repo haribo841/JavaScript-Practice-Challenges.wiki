@@ -11,8 +11,7 @@ Create a function that takes two numbers as arguments and returns their sum.
 
 `addition(7, 3) ➞ 10`
 
-Notes
-Don't forget to `return` the result.
+* Don't forget to `return` the result.
 
 ### Complexity
 _O(1)_, function performs a single arithmetic operation—adding two numbers—which takes the same constant amount of time regardless of the input values.
