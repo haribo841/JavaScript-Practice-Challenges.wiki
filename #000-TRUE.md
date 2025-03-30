@@ -15,7 +15,7 @@ All you have to do is type `return hello edabit.com` between the curly braces `{
 
 * The returned string must be in all lowercase letters.
 
-### Complexity:
+### Complexity
 _O(1)_, since the function simply returns a constant string without performing any operations or iterations, both its time and space complexities are constant.
 
 This means that the execution time and memory usage remain the same regardless of the input size.
