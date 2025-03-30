@@ -1,4 +1,4 @@
-# [How Edabit Works](https://edabit.com/challenge/NyAFty4To88YCFMij)
+# [How Edabit Works](https://edabit.com/challenge/ARr5tA458o2tC9FTN)
 Published by [Matt](https://edabit.com/user/BkPgkDQGHm66X4Qai)
 
 language_fundamentals strings
