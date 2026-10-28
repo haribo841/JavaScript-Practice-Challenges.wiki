@@ -1,7 +1,33 @@
-In the world of programming, coding challenges are an excellent way to develop skills and test knowledge. For those looking to tackle JavaScript challenges, Edabit offers a rich library of tasks that can aid in learning and refining programming techniques.
+# JavaScript Practice Challenges
 
-GitHub, home to millions of programming projects, is also a platform where developers can share their solutions and collaborate on various challenges. For example, repositories like "JavaScript Mastery: Projects and Challenges" showcase how users share their answers to questions and solutions to programming exercises, fostering a community of learning and collaboration.
+A page for every one of the 307 JavaScript solutions, numbered 000-306. Each entry contains the current implementation, its inline assertions, a link to the executable source and a command for running that exercise.
 
-One of the key features of GitHub is the ability to create wiki pages, which serve as a central documentation hub for projects. GitHub wikis allow for easy knowledge management and sharing with other users. This means that both novice and experienced programmers can use the information gathered there to better understand tasks and find helpful tips or solutions.
+## Solution catalog
 
-For those interested in creating their own wiki pages on GitHub, it's worth noting the available tools and features, such as GitHub Pages, which enable publishing websites directly from repositories. This is an excellent way to present projects and share documentation with the broader community.
+- [Exercises 000-099](Catalog-000-099)
+- [Exercises 100-199](Catalog-100-199)
+- [Exercises 200-299](Catalog-200-299)
+- [Exercises 300-306](Catalog-300-306)
+
+## Getting started
+
+Clone the repository and use Node.js matching `^20.19.0 || ^22.13.0 || >=24` (the runtime requirement of ESLint 10).
+
+~~~sh
+git clone https://github.com/haribo841/JavaScript-Practice-Challenges.git
+cd JavaScript-Practice-Challenges
+npm ci
+npm run check
+~~~
+
+`npm run lint` checks JavaScript with ESLint. `npm test` executes all 307 exercise files in separate Node.js processes, with a five-second timeout per file. Assertions throw on failure, and any failed exercise makes the test command fail.
+
+[Testing and tooling](Testing-and-tooling) explains individual runs, runtime requirements and verification limits.
+
+## Reference material
+
+The original wiki pages are retained in the [historical archive](Archive-2026-10-28). Matching study notes appear in clearly labelled historical sections. They can describe a different language or numbering scheme and are not a JavaScript benchmark.
+
+Duplicate exercise topics keep their original numbers. In particular, 132 and 306 are separate first-truthy exercises; neither is removed. Entry 000 documents its actual greeting implementation despite the old filename.
+
+[Repository](https://github.com/haribo841/JavaScript-Practice-Challenges) | [ESLint configuration](https://github.com/haribo841/JavaScript-Practice-Challenges/blob/master/eslint.config.js) | [Report an issue](https://github.com/haribo841/JavaScript-Practice-Challenges/issues)

@@ -1,0 +1,30 @@
+# 115 Pair Management
+
+Given two arguments, return an array which contains these two arguments.
+
+[Current source and tests](https://github.com/haribo841/JavaScript-Practice-Challenges/blob/master/Edabit/115%20Pair%20Management.js) | [Catalog](Home) | [Testing and tooling](Testing-and-tooling)
+
+## Run this solution
+
+From the cloned repository root, after installing dependencies:
+
+~~~sh
+node "Edabit/115 Pair Management.js"
+~~~
+
+Assertions are kept alongside the implementation and throw on failure. A successful run exits with code 0. Run every exercise with `npm test` or both lint and tests with `npm run check`.
+
+## Current implementation and tests
+
+This is the complete executable file, including its imports and inline test cases. Run it from the repository, not as an isolated file copied out of the wiki. Line endings and trailing whitespace are normalized; executable tokens are unchanged.
+
+~~~javascript
+//Given two arguments, return an array which contains these two arguments.
+function makePair(num1, num2) {
+    return [num1, num2];
+}
+import { assertEquals } from '../testHelper.js';
+assertEquals(makePair(1, 2), [1, 2])
+assertEquals(makePair(21, 82), [21, 82])
+assertEquals(makePair(4213, 526), [4213, 526])
+~~~

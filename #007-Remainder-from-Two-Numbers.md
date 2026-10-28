@@ -1,26 +1,35 @@
-# [Return the Remainder from Two Numbers](https://edabit.com/challenge/Q2j5FTFtsk7PdzrQk)
-Published by [shahednasser
-](https://edabit.com/user/qfZTGo3mgRsbyKka7)
+# 007 Remainder from Two Numbers
 
-math numbers
+There is a single operator in C#, capable of providing the remainder of a division operation.
+Two numbers are passed as parameters. The first parameter divided by the second parameter will
+have a remainder, possibly zero. Return that value.
 
-There is a single operator in JavaScript, capable of providing the remainder of a division operation. Two numbers are passed as parameters. The first parameter divided by the second parameter will have a remainder, possibly zero. Return that value.
+[Current source and tests](https://github.com/haribo841/JavaScript-Practice-Challenges/blob/master/Edabit/007%20Remainder%20from%20Two%20Numbers.js) | [Catalog](Home) | [Testing and tooling](Testing-and-tooling)
 
-`remainder(1, 3) ➞ 1`
+## Run this solution
 
-`remainder(3, 4) ➞ 3`
+From the cloned repository root, after installing dependencies:
 
-`remainder(-9, 45) ➞ -9`
+~~~sh
+node "Edabit/007 Remainder from Two Numbers.js"
+~~~
 
-`remainder(5, 5) ➞ 0`
+Assertions are kept alongside the implementation and throw on failure. A successful run exits with code 0. Run every exercise with `npm test` or both lint and tests with `npm run check`.
 
-Notes
-* The tests only use positive and negative integers.
-* Don't forget to return the result.
+## Current implementation and tests
 
-### Complexity
-_O(1)_, function uses the remainder operator (`%`) to calculate the remainder when the first number is divided by the second. Since this involves only a single arithmetic operation, both the time and space complexities are constant.
+This is the complete executable file, including its imports and inline test cases. Run it from the repository, not as an isolated file copied out of the wiki. Line endings and trailing whitespace are normalized; executable tokens are unchanged.
 
-This means that the execution time and memory usage remain the same regardless of the input size.
-
-![flowchart](https://lh3.googleusercontent.com/pw/AP1GczNKdHCXhu94j28fEGN1v0ALewCefL5_olRYa6vHdPy5jSc7e5nBmC_U7XfHlNw1ORwcybOzEZklAbnz3uLHtaK_VE2nytxoY3r7qwInFrvhy7i5R0JW5x7nRempHtXkCULRieHoYxm9wI5bJhw7cilL=w1429-h911-s-no-gm?authuser=4)
+~~~javascript
+/*There is a single operator in C#, capable of providing the remainder of a division operation.
+Two numbers are passed as parameters. The first parameter divided by the second parameter will
+have a remainder, possibly zero. Return that value.*/
+function remainder(x, y) {
+    return x % y;
+}
+import * as Test from '../testHelper.js';
+Test.assertEquals(remainder(7, 2), 1)
+Test.assertEquals(remainder(3, 4), 3)
+Test.assertEquals(remainder(-9, 45), -9)
+Test.assertEquals(remainder(5, 5), 0)
+~~~

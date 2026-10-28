@@ -1,24 +1,30 @@
-# [Convert Age to Days](https://edabit.com/challenge/nkkKguC5TgWnBiMLA)
-Published by [medyah99](https://edabit.com/user/medyah99)
-
-algebra algorithms math
+# 005 Age to Days
 
 Create a function that takes the age in years and returns the age in days.
 
-`CalcAge(65) ➞ 23725`
+[Current source and tests](https://github.com/haribo841/JavaScript-Practice-Challenges/blob/master/Edabit/005%20Age%20to%20Days.js) | [Catalog](Home) | [Testing and tooling](Testing-and-tooling)
 
-`CalcAge(0) ➞ 0`
+## Run this solution
 
-`CalcAge(20) ➞ 7300`
+From the cloned repository root, after installing dependencies:
 
-Notes
-* Use 365 days as the length of a year for this challenge.
-* Ignore leap years and days between last birthday and now.
-* Expect only positive integer inputs.
+~~~sh
+node "Edabit/005 Age to Days.js"
+~~~
 
-### Complexity
-_O(1)_, function performs a simple multiplication operation—multiplying the input age (in years) by 365—which takes constant time and uses constant space..
+Assertions are kept alongside the implementation and throw on failure. A successful run exits with code 0. Run every exercise with `npm test` or both lint and tests with `npm run check`.
 
-This means that the execution time and memory usage remain the same regardless of the input size.
+## Current implementation and tests
 
-![flowchart](https://lh3.googleusercontent.com/pw/AP1GczMbyAddKy54VjgcDppXbYffz2lAxeQ6R7TL9hwJfdMPmE-kmAZJqpNwyxMNtQAF0yr9sf33I8bgQsqKK7vIdQT2WAm0xbYSXVVqWSI3dC05hX39tJdtmEVQlsIYzprQakGjstKZIpduOofvf2qfDlq9=w1560-h782-s-no-gm?authuser=4)
+This is the complete executable file, including its imports and inline test cases. Run it from the repository, not as an isolated file copied out of the wiki. Line endings and trailing whitespace are normalized; executable tokens are unchanged.
+
+~~~javascript
+//Create a function that takes the age in years and returns the age in days.
+function calcAge(age) {
+    return age * 365;
+}
+import * as Test from '../testHelper.js';
+Test.assertEquals(calcAge(10), 3650)
+Test.assertEquals(calcAge(0), 0)
+Test.assertEquals(calcAge(73), 26645)
+~~~

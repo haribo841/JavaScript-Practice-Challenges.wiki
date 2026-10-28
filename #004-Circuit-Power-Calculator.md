@@ -1,21 +1,30 @@
-# [Return the Next Number from the Integer Passed](https://edabit.com/challenge/wAdE9te55cowBLcPs)
-Published by [Matt](https://edabit.com/user/BkPgkDQGHm66X4Qai)
+# 004 Circuit Power Calculator
 
-algebra math numbers
+Create a function that takes voltage and current and returns the calculated power.
 
-Create a function that takes `voltage` and `current` and returns the calculated **power**.
+[Current source and tests](https://github.com/haribo841/JavaScript-Practice-Challenges/blob/master/Edabit/004%20Circuit%20Power%20Calculator.js) | [Catalog](Home) | [Testing and tooling](Testing-and-tooling)
 
-`circuitPower(230, 10) ➞ 2300`
+## Run this solution
 
-`circuitPower(110, 3) ➞ 330`
+From the cloned repository root, after installing dependencies:
 
-`circuitPower(480, 20) ➞ 9600`
+~~~sh
+node "Edabit/004 Circuit Power Calculator.js"
+~~~
 
-* Requires basic calculation of electrical circuits.
+Assertions are kept alongside the implementation and throw on failure. A successful run exits with code 0. Run every exercise with `npm test` or both lint and tests with `npm run check`.
 
-### Complexity
-_O(1)_, function performs a simple arithmetic operation—multiplying voltage and current—which executes in constant time and uses constant space.
+## Current implementation and tests
 
-This means that the execution time and memory usage remain the same regardless of the input size.
+This is the complete executable file, including its imports and inline test cases. Run it from the repository, not as an isolated file copied out of the wiki. Line endings and trailing whitespace are normalized; executable tokens are unchanged.
 
-![flowchart](https://lh3.googleusercontent.com/pw/AP1GczOtFXmDvzxc9CspajUWxfYY71hOt-1qgY3KWttJZMV4DLOGD2XKzTEsEB4Vgy3ft3E32PXVGuwa1VpNPX0Sn_fYho--KTLzBEeRgjHkR95CKn9-L_8kJd29KF-ZTxAAdWSIzpwmJ7hy3XbpihTG7X4T=w1560-h782-s-no-gm?authuser=4)
+~~~javascript
+//Create a function that takes voltage and current and returns the calculated power.
+function circuitPower(voltage, current) {
+    return voltage * current;
+}
+import * as Test from '../testHelper.js';
+Test.assertEquals(circuitPower(110, 3), 330)
+Test.assertEquals(circuitPower(230, 10), 2300)
+Test.assertEquals(circuitPower(480, 20), 9600)
+~~~

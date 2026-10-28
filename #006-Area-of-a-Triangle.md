@@ -1,25 +1,32 @@
-# [Area of a Triangle](https://edabit.com/challenge/3CaszbdZYGN4otQD8)
-Published by [EstoniaAndEnglish](https://edabit.com/user/xv7Xah96onFoKf5Nm)
+# 006 Area of a Triangle
 
-geometry math numbers
+Write a function that takes the base and height of a triangle and return its area.
 
-Write a function that takes the base and height of a triangle and `return` its area.
+[Current source and tests](https://github.com/haribo841/JavaScript-Practice-Challenges/blob/master/Edabit/006%20Area%20of%20a%20Triangle.js) | [Catalog](Home) | [Testing and tooling](Testing-and-tooling)
 
-`triArea(3, 2) ➞ 3`
+## Run this solution
 
-`triArea(7, 4) ➞ 14`
+From the cloned repository root, after installing dependencies:
 
-`triArea(10, 10) ➞ 50`
+~~~sh
+node "Edabit/006 Area of a Triangle.js"
+~~~
 
-Notes
+Assertions are kept alongside the implementation and throw on failure. A successful run exits with code 0. Run every exercise with `npm test` or both lint and tests with `npm run check`.
 
-* The area of a triangle is: `(base * height) / 2`
+## Current implementation and tests
 
-* Don't forget to return the result.
+This is the complete executable file, including its imports and inline test cases. Run it from the repository, not as an isolated file copied out of the wiki. Line endings and trailing whitespace are normalized; executable tokens are unchanged.
 
-### Complexity
-_O(1)_, function performs a fixed number of arithmetic operations—multiplying the base and height, and then dividing by 2. This results in constant time and constant space usage.
-
-This means that the execution time and memory usage remain the same regardless of the input size.
-
-![flowchart](https://lh3.googleusercontent.com/pw/AP1GczN-BACv4vjL_5hZt_PBUNfV2Y-_SciosVOg6W9heBhcuAHfAjxZ38BUtw8ZravUwdsDz_XosNGkV5uhY-hZ6iMHpA7KkSSKhC2L2gITQvLTsaWmm8y6WTCM-6ES266vdcuEEVJatKGOCm8kBkOR-96e=w1560-h782-s-no-gm?authuser=4)
+~~~javascript
+//Write a function that takes the base and height of a triangle and return its area.
+function triArea(base, height) {
+    return base * height / 2;
+}
+import * as Test from '../testHelper.js';
+Test.assertEquals(triArea(3, 2), 3)
+Test.assertEquals(triArea(5, 4), 10)
+Test.assertEquals(triArea(10, 10), 50)
+Test.assertEquals(triArea(0, 60), 0)
+Test.assertEquals(triArea(12, 11), 66)
+~~~

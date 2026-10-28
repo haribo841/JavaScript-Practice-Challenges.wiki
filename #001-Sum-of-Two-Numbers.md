@@ -1,21 +1,31 @@
-# [Return the Sum of Two Numbers](https://edabit.com/challenge/3LpBLgNRyaHMvNb4j)
-Published by [formateur](https://edabit.com/user/T7CJWkZyYudtwFN64)
-
-algebra language_fundamentals math numbers
+# 001 Sum of Two Numbers
 
 Create a function that takes two numbers as arguments and returns their sum.
 
-`addition(3, 2) ➞ 5`
+[Current source and tests](https://github.com/haribo841/JavaScript-Practice-Challenges/blob/master/Edabit/%E2%80%8E001%20Sum%20of%20Two%20Numbers.js) | [Catalog](Home) | [Testing and tooling](Testing-and-tooling)
 
-`addition(-3, -6) ➞ -9`
+## Run this solution
 
-`addition(7, 3) ➞ 10`
+From the cloned repository root, after installing dependencies:
 
-* Don't forget to `return` the result.
+~~~sh
+node "Edabit/‎001 Sum of Two Numbers.js"
+~~~
 
-### Complexity
-_O(1)_, function performs a single arithmetic operation—adding two numbers—which takes the same constant amount of time regardless of the input values.
+Assertions are kept alongside the implementation and throw on failure. A successful run exits with code 0. Run every exercise with `npm test` or both lint and tests with `npm run check`.
 
-This means that the execution time and memory usage remain the same regardless of the input size.
+## Current implementation and tests
 
-![flowchart](https://lh3.googleusercontent.com/pw/AP1GczOzcYnoTF-2dzKO3piL2mgy958mP1I0BVxuHbjYcvauwWvu58oIeE3ApQmYvcNgGD5tJgpKJjCXdSXvgIrp__MtnyV_BnB43ze5FkH_CPBrVwQ9eX7SI1N1QXcTEfM5WtpcnH3tMaYy01luNWhkVC2J=w1560-h782-s-no-gm?authuser=4)
+This is the complete executable file, including its imports and inline test cases. Run it from the repository, not as an isolated file copied out of the wiki. Line endings and trailing whitespace are normalized; executable tokens are unchanged.
+
+~~~javascript
+//Create a function that takes two numbers as arguments and returns their sum.
+function addition(a, b) {
+    return a + b;
+}
+import * as Test from '../testHelper.js';
+Test.assertEquals(addition(2, 3), 5)
+Test.assertEquals(addition(-3, -6), -9)
+Test.assertEquals(addition(7, 3), 10)
+Test.assertEquals(addition(88, 2), 90)
+~~~

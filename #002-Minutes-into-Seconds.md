@@ -1,21 +1,31 @@
-# [Convert Minutes into Seconds](https://edabit.com/challenge/MtNAJmJZ49i5Xf3AW)
-Published by [Matt](https://edabit.com/user/BkPgkDQGHm66X4Qai)
+# 002 Minutes into Seconds
 
-language_fundamentals math numbers
+Write a function that takes an integer minutes and converts it to seconds.
 
-Write a function that takes an integer `minutes` and converts it to seconds.
+[Current source and tests](https://github.com/haribo841/JavaScript-Practice-Challenges/blob/master/Edabit/002%20Minutes%20into%20Seconds.js) | [Catalog](Home) | [Testing and tooling](Testing-and-tooling)
 
-`convert(5) ➞ 300`
+## Run this solution
 
-`convert(3) ➞ 180`
+From the cloned repository root, after installing dependencies:
 
-`convert(2) ➞ 120`
+~~~sh
+node "Edabit/002 Minutes into Seconds.js"
+~~~
 
-* Don't forget to `return` the result.
+Assertions are kept alongside the implementation and throw on failure. A successful run exits with code 0. Run every exercise with `npm test` or both lint and tests with `npm run check`.
 
-### Complexity
-_O(1)_, function performs a single arithmetic operation (multiplying by 60) regardless of the input value, meaning it executes in constant time and uses constant space.
+## Current implementation and tests
 
-This means that the execution time and memory usage remain the same regardless of the input size.
+This is the complete executable file, including its imports and inline test cases. Run it from the repository, not as an isolated file copied out of the wiki. Line endings and trailing whitespace are normalized; executable tokens are unchanged.
 
-![flowchart](https://lh3.googleusercontent.com/pw/AP1GczOymOTwNpI3PVs2bD_qaRhNCQ2rwR1wTZZaqqyZYe-pKm6aux-z42bNxqa7rkCm56CSZfCtT1kfcxZqS87T9VtecDEHowmil63Si3MFWwevNVuhF0gAsTDXPDLO6ZTB9Xd3Jb_mXvc_8M1M2FvJ33ht=w1560-h782-s-no-gm?authuser=4)
+~~~javascript
+//Write a function that takes an integer minutes and converts it to seconds.
+function convert(minutes) {
+    return minutes * 60;
+}
+import * as Test from '../testHelper.js';
+Test.assertEquals(convert(6), 360)
+Test.assertEquals(convert(4), 240)
+Test.assertEquals(convert(8), 480)
+Test.assertEquals(convert(60), 3600)
+~~~
