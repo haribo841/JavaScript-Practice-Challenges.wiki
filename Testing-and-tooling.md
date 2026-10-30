@@ -16,7 +16,9 @@ npm run check
 npm audit --audit-level=low
 ~~~
 
-The full check runs lint first and then all 307 exercise files. Every file executes in its own process with a five-second timeout. `testHelper.js` uses strict Node.js assertions and throws on failures. Any timeout, non-zero exit or process error causes the runner to fail.
+The full check runs lint first, the eight worker-pool regression tests next, and then all 307 exercise files. Every exercise executes in its own process with a five-second timeout. At most four challenge processes run at once; results are reported in filename order. `testHelper.js` uses strict Node.js assertions and throws on failures. Any timeout, non-zero exit or process error causes the runner to fail.
+
+The worker-pool tests cover the concurrency limit, stable result ordering, sequential mode, empty input, avoiding duplicated work, retaining failed-process results, unexpected worker failures and invalid concurrency settings. Run them separately with `node --test`.
 
 ## Individual solutions
 
@@ -31,8 +33,8 @@ Assertions and expectations are inline in each source file. The runner reports p
 
 ## Shared code
 
-[Test helper](https://github.com/haribo841/JavaScript-Practice-Challenges/blob/master/testHelper.js), [test runner](https://github.com/haribo841/JavaScript-Practice-Challenges/blob/master/scripts/run-challenges.js) and [arithmetic-expression helper](https://github.com/haribo841/JavaScript-Practice-Challenges/blob/master/lib/evaluateArithmeticExpression.js) support the exercise files; they are not additional numbered solutions.
+[Test helper](https://github.com/haribo841/JavaScript-Practice-Challenges/blob/master/testHelper.js), [test runner](https://github.com/haribo841/JavaScript-Practice-Challenges/blob/master/scripts/run-challenges.js), [bounded worker pool](https://github.com/haribo841/JavaScript-Practice-Challenges/blob/master/lib/runChallengePool.js) and [arithmetic-expression helper](https://github.com/haribo841/JavaScript-Practice-Challenges/blob/master/lib/evaluateArithmeticExpression.js) support the exercise files; they are not additional numbered solutions. The [worker-pool tests](https://github.com/haribo841/JavaScript-Practice-Challenges/blob/master/test/runChallengePool.test.js) are part of `npm test`.
 
 The wiki is documentation and is not executed by the test runner. Its code excerpts must be refreshed when solutions change. Historical study diagrams and cross-language timings are not evidence of current JavaScript behavior.
 
-SonarQube Cloud runs after a push to the main branch. Its actual result for the pushed revision is a separate check from local tests. Existing teaching-contract findings must not be hidden by disabling rules or changing the required exercise behavior.
+SonarQube Cloud runs after a push to the main branch. Its actual result for the pushed revision is a separate check from local tests. Exercises that require mixed return types declare their unions in JSDoc; those outputs remain unchanged. No analysis rules are disabled for these fixes. Exercise 304 explicitly modernizes its original string-rejection detail to an `Error` with the same message and a stack trace, as documented on [its page](%23304-Reject-Callback).

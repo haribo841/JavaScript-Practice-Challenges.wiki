@@ -20,7 +20,7 @@ npm ci
 npm run check
 ~~~
 
-`npm run lint` checks JavaScript with ESLint. `npm test` executes all 307 exercise files in separate Node.js processes, with a five-second timeout per file. Assertions throw on failure, and any failed exercise makes the test command fail.
+`npm run lint` checks JavaScript with ESLint. `npm test` first runs the worker-pool regression tests, then executes all 307 exercise files in separate Node.js processes, with a five-second timeout per file and at most four processes active at once. Reporting follows filename order even when processes finish in a different order. Assertions throw on failure, and any failed exercise makes the test command fail.
 
 [Testing and tooling](Testing-and-tooling) explains individual runs, runtime requirements and verification limits.
 
