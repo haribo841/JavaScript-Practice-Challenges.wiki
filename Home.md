@@ -31,3 +31,7 @@ The original wiki pages are retained in the [historical archive](Archive-2026-10
 Duplicate exercise topics keep their original numbers. In particular, 132 and 306 are separate first-truthy exercises; neither is removed. Entry 000 documents its actual greeting implementation despite the old filename.
 
 [Repository](https://github.com/haribo841/JavaScript-Practice-Challenges) | [ESLint configuration](https://github.com/haribo841/JavaScript-Practice-Challenges/blob/master/eslint.config.js) | [Report an issue](https://github.com/haribo841/JavaScript-Practice-Challenges/issues)
+
+## Repository guide
+
+[Getting started](Getting-Started) | [Project map and checks](Project-Map) | [Sources, attribution and reuse](Sources-and-Reuse)

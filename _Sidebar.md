@@ -12,3 +12,5 @@
 - [Testing and tooling](Testing-and-tooling)
 - [Historical wiki archive](Archive-2026-10-28)
 - [Repository](https://github.com/haribo841/JavaScript-Practice-Challenges)
+
+[Repository guide](Getting-Started) | [Project map](Project-Map) | [Sources and reuse](Sources-and-Reuse)
